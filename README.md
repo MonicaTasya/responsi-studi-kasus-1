@@ -3,7 +3,7 @@
 Nama : Monica Anastasya Dantina  
 NIU : 544527  
 Sesi : [SESI]  
-Secret String : [SECRET_STRING]
+Secret String : 5c59b128435c15cb7e0cc71fa9ab502ce4456f5fca5c5bcf2cab153b8f73f1ef20261211032819
 
 ## Checklist Responsi
 
